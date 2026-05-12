@@ -1,0 +1,3 @@
+*.ipynb linguist-language=Jupyter Notebook
+report.pdf -linguist-detectable
+requirements.txt -linguist-detectable
